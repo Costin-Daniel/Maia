@@ -1,6 +1,10 @@
-import { bootstrapApplication } from '@angular/platform-browser';
-import { appConfig } from './app/app.config';
-import { App } from './app/app';
-
-bootstrapApplication(App, appConfig)
-  .catch((err) => console.error(err));
+import {Component} from '@angular/core';
+@Component({
+  selector: 'app-root',
+  imports: [],
+  template: ` <h1>Hello world!</h1> `,
+  styleUrls: ['./app.css'],
+})
+export class App {
+  title = 'homes';
+}
